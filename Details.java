@@ -5,5 +5,8 @@ public class Details{
 
         System.out.println("Learning Git Fundamentals");
         System.out.println("Java + Git Practice");
+
+        int a = 10, b = 20;
+        System.out.println(a + b);
     }
 } 
